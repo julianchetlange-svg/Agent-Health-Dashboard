@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796300062859,
+  "generatedAt": 1796315908215,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 28
+      "runCount": 29
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -147,7 +147,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Dev-Facility-Fleet-Landing-Page"
       },
-      "runCount": 29
+      "runCount": 30
     },
     {
       "id": "project-summary-progress",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 19
+      "runCount": 20
     },
     {
       "id": "store-dev-fleet-update",
@@ -210,6 +210,30 @@
     }
   ],
   "runs": [
+    {
+      "agentId": "project-summary-progress",
+      "at": 1796315594000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/3, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1796311445000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/3, 9:24 AM CT) for Dec 2 alerts; \"EnTouch/BMS alerts updated - Thu Dec 3\" email sent 9:24 AM CT, after the page push"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1796302196000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/3, 6:49 AM CT): daily date sync"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796300250000,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-02.csv saved to Drive (Thu 12/3, 7:17 AM CT); GitHub dashboard push for December 2 not seen yet"
+    },
     {
       "agentId": "project-summary-progress",
       "at": 1796292192000,
@@ -344,12 +368,6 @@
     },
     {
       "agentId": "dvir-report-master",
-      "at": 1793927789000,
-      "status": "ok",
-      "summary": "DVIR dashboard updated on GitHub (push Thu 11/5, 7:16 PM CT)"
-    },
-    {
-      "agentId": "dvir-report-master",
       "at": 1793973596707,
       "status": "ok",
       "summary": "DVIR-REPORT-MASTER-2026-11-05.csv saved to Drive (Fri 11/6, 7:19 AM CT)"
@@ -377,12 +395,6 @@
       "at": 1793995139000,
       "status": "ok",
       "summary": "BMS page updated on GitHub (push Fri 11/6, 1:58 PM CT); alert email sent 1:58 PM CT"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1794006255000,
-      "status": "ok",
-      "summary": "Landing page updated on GitHub (push Fri 11/6, 5:04 PM CT)"
     },
     {
       "agentId": "dvir-report-master",
@@ -1408,7 +1420,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1796176224000,
+      "lastAt": 1796313046000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
@@ -1424,7 +1436,7 @@
       "id": "psp-contingency",
       "agentId": "project-summary-progress",
       "name": "Fexa Current Budget Year Contingency",
-      "lastAt": 1795710637000,
+      "lastAt": 1796315422000,
       "maxQuietHours": 192,
       "gmail": "from:donotreply@fexa.io subject:\"Current Budget Year Contingency\""
     },
@@ -1432,7 +1444,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1796221806000,
+      "lastAt": 1796308204000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
