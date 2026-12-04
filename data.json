@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796386411190,
+  "generatedAt": 1796402268099,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 29
+      "runCount": 30
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 20
+      "runCount": 21
     },
     {
       "id": "store-dev-fleet-update",
@@ -206,7 +206,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Development-Fleet-Update"
       },
-      "runCount": 4
+      "runCount": 5
     }
   ],
   "runs": [
@@ -365,12 +365,6 @@
       "at": 1793872982000,
       "status": "ok",
       "summary": "Report staged on GitHub (push Thu 11/5, 4:03 AM CT), Module export loaded"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1793973596707,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-05.csv saved to Drive (Fri 11/6, 7:19 AM CT)"
     },
     {
       "agentId": "dvir-report-master",
@@ -1403,6 +1397,24 @@
       "at": 1796339052000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/3, 5:04 PM CT): daily date sync"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1796397846000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/4, 9:24 AM CT) for Dec 3 alerts; \"BMS alerts updated\" email sent 9:24 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796390367000,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-03.csv saved to Drive (Fri 12/4, 7:14 AM CT); GitHub dashboard refreshed for December 3 inspections (push Fri 12/4, 7:19 AM CT)"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1796388199000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/4, 6:43 AM CT): scheduled refresh"
     }
   ],
   "inputs": [
@@ -1450,7 +1462,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1796308204000,
+      "lastAt": 1796394605000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
