@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796402268099,
+  "generatedAt": 1796472809479,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -26,7 +26,7 @@
         "github": "julianchetlange-svg/Current-Fleet-Assets",
         "gmail": "from:donotreply@fexa.io subject:\"Daily Fleet Asset Report\""
       },
-      "runCount": 34
+      "runCount": 35
     },
     {
       "id": "dvir-report-master",
@@ -89,7 +89,7 @@
         "github": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
         "gmail": "from:donotreply@fexa.io subject:\"Fleet Out Of Service\""
       },
-      "runCount": 32
+      "runCount": 33
     },
     {
       "id": "mtd-fuel-trends",
@@ -147,7 +147,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Dev-Facility-Fleet-Landing-Page"
       },
-      "runCount": 30
+      "runCount": 31
     },
     {
       "id": "project-summary-progress",
@@ -409,12 +409,6 @@
       "summary": "BMS page updated on GitHub (push Sat 11/7, 9:10 AM CT), backfilled the missing Nov 5 report; \"EnTouch/BMS alerts updated\" email sent 9:10 AM CT, after the page push"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1794179055000,
-      "status": "ok",
-      "summary": "Landing page updated on GitHub (push Sun 11/8, 5:04 PM CT)"
-    },
-    {
       "agentId": "dvir-report-master",
       "at": 1794231302000,
       "status": "ok",
@@ -461,18 +455,6 @@
       "at": 1794265458000,
       "status": "ok",
       "summary": "Daily date sync on report hub (push Mon 11/9, 5:04 PM CT)"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1794301907000,
-      "status": "ok",
-      "summary": "Daily update 2026-11-10 (push Tue 11/10, 3:11 AM CT)"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1794306642000,
-      "status": "ok",
-      "summary": "Out-of-service snapshot for Nov 10 (push Tue 11/10, 4:30 AM CT)"
     },
     {
       "agentId": "dvir-report-master",
@@ -1415,6 +1397,24 @@
       "at": 1796388199000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Fri 12/4, 6:43 AM CT): scheduled refresh"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1796425437000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/4, 5:03 PM CT): daily date sync"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1796461817000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/5, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1796466532000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/5, 4:28 AM CT); Fexa email received 4:00 AM CT"
     }
   ],
   "inputs": [
@@ -1422,7 +1422,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1796384617000,
+      "lastAt": 1796472499000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
@@ -1430,7 +1430,7 @@
       "id": "mtd-fill-rite",
       "agentId": "mtd-fuel-trends",
       "name": "Fill-Rite daily report",
-      "lastAt": 1796342721000,
+      "lastAt": 1796429112000,
       "maxQuietHours": 36,
       "gmail": "from:info@fuelcloud.com subject:\"Fill-Rite Report\""
     },
@@ -1438,7 +1438,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1796349213000,
+      "lastAt": 1796436593000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
@@ -1446,7 +1446,7 @@
       "id": "psp-module",
       "agentId": "project-summary-progress",
       "name": "Fexa Project Report - Module",
-      "lastAt": 1796292044000,
+      "lastAt": 1796292043000,
       "maxQuietHours": 192,
       "gmail": "from:donotreply@fexa.io subject:\"Project Report - Module\""
     },
