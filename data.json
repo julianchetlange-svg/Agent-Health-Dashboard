@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796747876128,
+  "generatedAt": 1796753610535,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -1464,7 +1464,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1796472499000,
+      "lastAt": 1796748886000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
