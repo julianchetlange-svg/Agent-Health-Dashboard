@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796732015818,
+  "generatedAt": 1796747876128,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 32
+      "runCount": 33
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 22
+      "runCount": 23
     },
     {
       "id": "store-dev-fleet-update",
@@ -1327,12 +1327,6 @@
       "summary": "DVIR dashboard updated on GitHub (push Sat 11/7, 7:18 AM CT)"
     },
     {
-      "agentId": "dvir-report-master",
-      "at": 1794057287867,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-06.csv saved to Drive (Sat 11/7, 7:14 AM CT)"
-    },
-    {
       "agentId": "bms-alert-report",
       "at": 1793995139000,
       "status": "ok",
@@ -1451,6 +1445,18 @@
       "at": 1793026766000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Mon 10/26, 9:59 AM CT)"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796736280000,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-07.csv saved to Drive (Tue 12/8, 7:20 AM CT); GitHub dashboard refreshed for December 7 inspections (push Tue 12/8, 7:24 AM CT)"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1796742552000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/8, 9:09 AM CT) for Dec 8 alerts; \"BMS alerts updated\" email sent 9:09 AM CT, after the page push"
     }
   ],
   "inputs": [
@@ -1498,7 +1504,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1796653808000,
+      "lastAt": 1796740205000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
