@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796904824596,
+  "generatedAt": 1796920667509,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 34
+      "runCount": 35
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -104,7 +104,7 @@
         "github": "julianchetlange-svg/MTD-Fuel-Trends",
         "gmailSent": "subject:\"Fuel Dashboard Updated\" in:sent"
       },
-      "runCount": 7
+      "runCount": 8
     },
     {
       "id": "pm-compliance-dashboard",
@@ -147,7 +147,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Dev-Facility-Fleet-Landing-Page"
       },
-      "runCount": 35
+      "runCount": 36
     },
     {
       "id": "project-summary-progress",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 23
+      "runCount": 24
     },
     {
       "id": "store-dev-fleet-update",
@@ -210,6 +210,36 @@
     }
   ],
   "runs": [
+    {
+      "agentId": "project-summary-progress",
+      "at": 1796920391000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/10, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1796915341000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/10, 9:09 AM CT) for Dec 9 alerts; \"EnTouch/BMS alerts updated - Wed Dec 9\" email sent 9:09 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796908672000,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-09.csv saved to Drive (Thu 12/10, 7:17 AM CT); GitHub dashboard push for December 9 not seen yet"
+    },
+    {
+      "agentId": "mtd-fuel-trends",
+      "at": 1796910838000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/10, 7:53 AM CT) for Nov 30–Dec 6, November closed and December MTD started; \"Fuel Dashboard Updated – Week of Nov 30–Dec 6, 2026\" email sent 7:55 AM CT, after the page push"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1796906902000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/10, 6:48 AM CT): daily date sync (Project Summary & Progress)"
+    },
     {
       "agentId": "project-summary-progress",
       "at": 1796896991000,
@@ -1153,12 +1183,6 @@
       "summary": "DVIR dashboard updated on GitHub (push Fri 11/13, 7:29 AM CT): November 12 manual Excel inspections and November 13 Fexa; DVIR-REPORT-MASTER-2026-11-12.xlsx saved to Drive 7:26 AM CT"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1794524645000,
-      "status": "ok",
-      "summary": "Daily date sync on report hub (push Thu 11/12, 5:04 PM CT): Daily DVIR Analysis, MTD Fuel Trends, 2027 Fleet Forecast"
-    },
-    {
       "agentId": "project-summary-progress",
       "at": 1794501191000,
       "status": "ok",
@@ -1289,12 +1313,6 @@
       "at": 1794234739477,
       "status": "ok",
       "summary": "DVIR-REPORT-MASTER-2026-11-07.csv saved to Drive (Mon 11/9, 7:32 AM CT)"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1794231302000,
-      "status": "ok",
-      "summary": "DVIR dashboard updated on GitHub (push Mon 11/9, 7:35 AM CT)"
     },
     {
       "agentId": "bms-alert-report",
@@ -1520,7 +1538,7 @@
       "id": "psp-contingency",
       "agentId": "project-summary-progress",
       "name": "Fexa Current Budget Year Contingency",
-      "lastAt": 1796315422000,
+      "lastAt": 1796920254000,
       "maxQuietHours": 192,
       "gmail": "from:donotreply@fexa.io subject:\"Current Budget Year Contingency\""
     },
@@ -1528,7 +1546,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1796826603000,
+      "lastAt": 1796913004000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
