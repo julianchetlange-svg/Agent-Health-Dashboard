@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796920667509,
+  "generatedAt": 1796991216259,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -26,7 +26,7 @@
         "github": "julianchetlange-svg/Current-Fleet-Assets",
         "gmail": "from:donotreply@fexa.io subject:\"Daily Fleet Asset Report\""
       },
-      "runCount": 40
+      "runCount": 41
     },
     {
       "id": "dvir-report-master",
@@ -89,7 +89,7 @@
         "github": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
         "gmail": "from:donotreply@fexa.io subject:\"Fleet Out Of Service\""
       },
-      "runCount": 38
+      "runCount": 39
     },
     {
       "id": "mtd-fuel-trends",
@@ -1147,28 +1147,10 @@
       "summary": "Fleet downtime update for Nov 14 (push Sat 11/14, 4:35 AM CT)"
     },
     {
-      "agentId": "fleet-out-of-service",
-      "at": 1794650433000,
-      "status": "ok",
-      "summary": "Fleet Out Of Service Report email received (Sat 11/14, 4:00 AM CT)"
-    },
-    {
       "agentId": "fexa-daily-fleet-asset",
       "at": 1794647449000,
       "status": "ok",
       "summary": "Daily update 2026-11-14 (push Sat 11/14, 3:10 AM CT)"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1794643223000,
-      "status": "ok",
-      "summary": "Daily Fleet Asset Report email received (Sat 11/14, 2:00 AM CT)"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1794611048000,
-      "status": "ok",
-      "summary": "Daily date sync on report hub (push Fri 11/13, 5:04 PM CT): Daily DVIR Analysis, 2027 Fleet Forecast"
     },
     {
       "agentId": "bms-alert-report",
@@ -1307,12 +1289,6 @@
       "at": 1794237190000,
       "status": "ok",
       "summary": "BMS page updated on GitHub (push Mon 11/9, 9:13 AM CT); \"EnTouch/BMS alerts updated - Sat Nov 7\" email sent 9:13 AM CT, after the page push. Report date is Sat 11/7 although the 11/8 Active Alerts CSV arrived at 8:30 AM CT"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1794234739477,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-07.csv saved to Drive (Mon 11/9, 7:32 AM CT)"
     },
     {
       "agentId": "bms-alert-report",
@@ -1499,6 +1475,30 @@
       "at": 1796822759000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Wed 12/9, 7:25 AM CT): PM Compliance bullet adjusted per owner"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1796980206000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1796985322000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 4:35 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796928755000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 9 published on GitHub (push Thu 12/10, 12:52 PM CT)"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1796943849000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/10, 5:04 PM CT): daily date sync (Daily DVIR Analysis, MTD Fuel Trends)"
     }
   ],
   "inputs": [
@@ -1506,7 +1506,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1796902800000,
+      "lastAt": 1796989819000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
@@ -1514,7 +1514,7 @@
       "id": "mtd-fill-rite",
       "agentId": "mtd-fuel-trends",
       "name": "Fill-Rite daily report",
-      "lastAt": 1796861112000,
+      "lastAt": 1796947512000,
       "maxQuietHours": 36,
       "gmail": "from:info@fuelcloud.com subject:\"Fill-Rite Report\""
     },
@@ -1522,7 +1522,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1796867506000,
+      "lastAt": 1796953891000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
