@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796991216259,
+  "generatedAt": 1797006761447,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 35
+      "runCount": 36
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 24
+      "runCount": 25
     },
     {
       "id": "store-dev-fleet-update",
@@ -206,7 +206,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Development-Fleet-Update"
       },
-      "runCount": 7
+      "runCount": 8
     }
   ],
   "runs": [
@@ -1255,12 +1255,6 @@
       "summary": "DVIR dashboard updated on GitHub (push Tue 11/10, 7:23 AM CT): November 9 DVIR and November 10 Fexa"
     },
     {
-      "agentId": "dvir-report-master",
-      "at": 1794316858890,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-09.csv saved to Drive (Tue 11/10, 7:20 AM CT)"
-    },
-    {
       "agentId": "fexa-facility-wo-followup",
       "at": 1794241518000,
       "status": "ok",
@@ -1499,6 +1493,24 @@
       "at": 1796943849000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/10, 5:04 PM CT): daily date sync (Daily DVIR Analysis, MTD Fuel Trends)"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797001751000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 9:09 AM CT) for Dec 11 alerts; \"EnTouch/BMS alerts updated - Fri Dec 11\" email sent 9:09 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796995234000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 10 published on GitHub (push Fri 12/11, 7:20 AM CT); DVIR-REPORT-MASTER-2026-12-10.csv added to Drive 7:18 AM CT"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1796992717000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 6:38 AM CT): scheduled refresh of Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets, Project Summary, MTD Fuel Trends and Canyon Lake Schedule"
     }
   ],
   "inputs": [
@@ -1546,7 +1558,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1796913004000,
+      "lastAt": 1796999404000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
