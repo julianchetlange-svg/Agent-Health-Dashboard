@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797077605498,
+  "generatedAt": 1797093159019,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 36
+      "runCount": 37
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 25
+      "runCount": 26
     },
     {
       "id": "store-dev-fleet-update",
@@ -1231,12 +1231,6 @@
       "summary": "BMS page updated on GitHub (push Tue 11/10, 9:13 AM CT); \"BMS alerts updated\" email sent 9:13 AM CT, after the page push. Report date is Mon 11/9 although the 11/10 Active Alerts CSV arrived at 8:30 AM CT"
     },
     {
-      "agentId": "dvir-report-master",
-      "at": 1794317039000,
-      "status": "ok",
-      "summary": "DVIR dashboard updated on GitHub (push Tue 11/10, 7:23 AM CT): November 9 DVIR and November 10 Fexa"
-    },
-    {
       "agentId": "fexa-facility-wo-followup",
       "at": 1794241518000,
       "status": "ok",
@@ -1511,6 +1505,18 @@
       "at": 1797030239000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Fri 12/11, 5:03 PM CT): daily date sync (Daily DVIR Analysis)"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1797081369000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 11 published on GitHub (push Sat 12/12, 7:16 AM CT); DVIR-REPORT-MASTER-2026-12-11.csv added to Drive 7:14 AM CT"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797088123000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/12, 9:08 AM CT) for Dec 12 alerts; \"EnTouch/BMS alerts updated - Sat Dec 12\" email sent 9:08 AM CT, after the page push"
     }
   ],
   "inputs": [
@@ -1518,7 +1524,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1796989819000,
+      "lastAt": 1797077689000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
@@ -1558,7 +1564,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1796999404000,
+      "lastAt": 1797085804000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
