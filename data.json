@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797006761447,
+  "generatedAt": 1797077605498,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -26,7 +26,7 @@
         "github": "julianchetlange-svg/Current-Fleet-Assets",
         "gmail": "from:donotreply@fexa.io subject:\"Daily Fleet Asset Report\""
       },
-      "runCount": 41
+      "runCount": 42
     },
     {
       "id": "dvir-report-master",
@@ -89,7 +89,7 @@
         "github": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
         "gmail": "from:donotreply@fexa.io subject:\"Fleet Out Of Service\""
       },
-      "runCount": 39
+      "runCount": 40
     },
     {
       "id": "mtd-fuel-trends",
@@ -147,7 +147,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Dev-Facility-Fleet-Landing-Page"
       },
-      "runCount": 36
+      "runCount": 37
     },
     {
       "id": "project-summary-progress",
@@ -1051,12 +1051,6 @@
       "summary": "Daily Fleet Asset Report email received (Tue 11/17, 2:00 AM CT)"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1794870246000,
-      "status": "ok",
-      "summary": "Daily date sync on report hub (push Mon 11/16, 5:04 PM CT): Fleet WO Follow-Up, PM Compliance, Daily DVIR Analysis, Facilities WO Follow-Up, Facilities Spend"
-    },
-    {
       "agentId": "pm-compliance-dashboard",
       "at": 1794855381000,
       "status": "ok",
@@ -1139,18 +1133,6 @@
       "at": 1794729641000,
       "status": "ok",
       "summary": "Daily Fleet Asset Report email received (Sun 11/15, 2:00 AM CT)"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1794652557000,
-      "status": "ok",
-      "summary": "Fleet downtime update for Nov 14 (push Sat 11/14, 4:35 AM CT)"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1794647449000,
-      "status": "ok",
-      "summary": "Daily update 2026-11-14 (push Sat 11/14, 3:10 AM CT)"
     },
     {
       "agentId": "bms-alert-report",
@@ -1511,6 +1493,24 @@
       "at": 1796992717000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Fri 12/11, 6:38 AM CT): scheduled refresh of Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets, Project Summary, MTD Fuel Trends and Canyon Lake Schedule"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797066602000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/12, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1797071431000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/12, 4:30 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797030239000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 5:03 PM CT): daily date sync (Daily DVIR Analysis)"
     }
   ],
   "inputs": [
@@ -1526,7 +1526,7 @@
       "id": "mtd-fill-rite",
       "agentId": "mtd-fuel-trends",
       "name": "Fill-Rite daily report",
-      "lastAt": 1796947512000,
+      "lastAt": 1797033912000,
       "maxQuietHours": 36,
       "gmail": "from:info@fuelcloud.com subject:\"Fill-Rite Report\""
     },
@@ -1534,7 +1534,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1796953891000,
+      "lastAt": 1797040595000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
