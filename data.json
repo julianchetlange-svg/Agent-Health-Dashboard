@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797179547966,
+  "generatedAt": 1797250411551,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -26,7 +26,7 @@
         "github": "julianchetlange-svg/Current-Fleet-Assets",
         "gmail": "from:donotreply@fexa.io subject:\"Daily Fleet Asset Report\""
       },
-      "runCount": 43
+      "runCount": 44
     },
     {
       "id": "dvir-report-master",
@@ -89,7 +89,7 @@
         "github": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
         "gmail": "from:donotreply@fexa.io subject:\"Fleet Out Of Service\""
       },
-      "runCount": 41
+      "runCount": 42
     },
     {
       "id": "mtd-fuel-trends",
@@ -1105,18 +1105,6 @@
       "summary": "Daily update 2026-11-16 (push Mon 11/16, 3:13 AM CT)"
     },
     {
-      "agentId": "fleet-out-of-service",
-      "at": 1794738907000,
-      "status": "ok",
-      "summary": "Fleet downtime update for Nov 15 (push Sun 11/15, 4:35 AM CT)"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1794733829000,
-      "status": "ok",
-      "summary": "Daily update 2026-11-15 (push Sun 11/15, 3:10 AM CT)"
-    },
-    {
       "agentId": "bms-alert-report",
       "at": 1794584800000,
       "status": "ok",
@@ -1517,6 +1505,18 @@
       "at": 1797116621000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Sat 12/12, 5:03 PM CT): daily date sync (Truck Utilization, Daily DVIR Analysis)"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797239400000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1797244101000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 4:28 AM CT); Fexa email received 4:00 AM CT"
     }
   ],
   "inputs": [
@@ -1532,7 +1532,7 @@
       "id": "mtd-fill-rite",
       "agentId": "mtd-fuel-trends",
       "name": "Fill-Rite daily report",
-      "lastAt": 1797120312000,
+      "lastAt": 1797206713000,
       "maxQuietHours": 36,
       "gmail": "from:info@fuelcloud.com subject:\"Fill-Rite Report\""
     },
