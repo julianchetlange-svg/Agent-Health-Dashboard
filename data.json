@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797336807856,
+  "generatedAt": 1797352346801,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 38
+      "runCount": 39
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -1135,12 +1135,6 @@
       "summary": "BMS page updated on GitHub (push Wed 11/11, 9:23 AM CT); \"EnTouch/BMS alerts updated - Tue Nov 10\" email sent 9:23 AM CT, after the page push. Report date is Tue 11/10 although the 11/11 Active Alerts CSV arrived at 8:30 AM CT"
     },
     {
-      "agentId": "dvir-report-master",
-      "at": 1794403431000,
-      "status": "ok",
-      "summary": "DVIR dashboard updated on GitHub (push Wed 11/11, 7:23 AM CT): November 10 inspections and November 11 Fexa"
-    },
-    {
       "agentId": "registration-inspection-report",
       "at": 1794400696000,
       "status": "ok",
@@ -1501,6 +1495,12 @@
       "summary": "Daily DVIR analysis for December 12 published on GitHub (push Mon 12/14, 7:18 AM CT); DVIR-REPORT-MASTER-2026-12-12.csv added to Drive 7:16 AM CT"
     },
     {
+      "agentId": "dvir-report-master",
+      "at": 1797340682000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 14 published on GitHub (push Tue 12/15, 7:18 AM CT); DVIR-REPORT-MASTER-2026-12-14.csv added to Drive 7:16 AM CT"
+    },
+    {
       "agentId": "fexa-open-wo-fleet",
       "at": 1797265289000,
       "status": "ok",
@@ -1548,7 +1548,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1797077689000,
+      "lastAt": 1797341477000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
@@ -1588,7 +1588,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1797258607000,
+      "lastAt": 1797345005000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
