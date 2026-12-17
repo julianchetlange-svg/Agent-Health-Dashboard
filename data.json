@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797509321377,
+  "generatedAt": 1797525280448,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -104,7 +104,7 @@
         "github": "julianchetlange-svg/MTD-Fuel-Trends",
         "gmailSent": "subject:\"Fuel Dashboard Updated\" in:sent"
       },
-      "runCount": 8
+      "runCount": 9
     },
     {
       "id": "pm-compliance-dashboard",
@@ -147,7 +147,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Dev-Facility-Fleet-Landing-Page"
       },
-      "runCount": 41
+      "runCount": 42
     },
     {
       "id": "project-summary-progress",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 28
+      "runCount": 29
     },
     {
       "id": "store-dev-fleet-update",
@@ -210,6 +210,36 @@
     }
   ],
   "runs": [
+    {
+      "agentId": "project-summary-progress",
+      "at": 1797525189000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/17, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797519867000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/17, 9:04 AM CT) for Dec 16 alerts; \"EnTouch/BMS alerts updated - Wed Dec 16\" email sent 9:04 AM CT, after the page push"
+    },
+    {
+      "agentId": "mtd-fuel-trends",
+      "at": 1797516100000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/17, 8:01 AM CT): December forecast revised per owner request; \"Fuel Dashboard Updated (Revised) \u2013 Week of Dec 7\u2013Dec 13, 2026\" email sent 8:03 AM CT, after the page push"
+    },
+    {
+      "agentId": "mtd-fuel-trends",
+      "at": 1797515525000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/17, 7:52 AM CT) for Dec 7\u201313; \"Fuel Dashboard Updated \u2013 Week of Dec 7\u2013Dec 13, 2026\" email sent 7:53 AM CT, after the page push"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797511873000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/17, 6:51 AM CT): daily date sync (Project Summary & Progress)"
+    },
     {
       "agentId": "fleet-out-of-service",
       "at": 1797503540000,
@@ -1183,12 +1213,6 @@
       "summary": "Page updated on GitHub (push Sat 11/21, 3:10 AM CT)"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1795215862000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Fri 11/20, 5:04 PM CT)"
-    },
-    {
       "agentId": "dvir-report-master",
       "at": 1795211193000,
       "status": "ok",
@@ -1507,12 +1531,6 @@
       "summary": "Page updated on GitHub (push Wed 11/4, 6:37 AM CT)"
     },
     {
-      "agentId": "bms-alert-report",
-      "at": 1793718475000,
-      "status": "ok",
-      "summary": "\"EnTouch/BMS alerts updated - Tue Nov 3\" email sent (Tue 11/3, 9:07 AM CT), after the page push"
-    },
-    {
       "agentId": "pm-compliance-dashboard",
       "at": 1793644843000,
       "status": "ok",
@@ -1594,7 +1612,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1797472258000,
+      "lastAt": 1797519376000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
@@ -1610,7 +1628,7 @@
       "id": "psp-contingency",
       "agentId": "project-summary-progress",
       "name": "Fexa Current Budget Year Contingency",
-      "lastAt": 1796920254000,
+      "lastAt": 1797525021000,
       "maxQuietHours": 192,
       "gmail": "from:donotreply@fexa.io subject:\"Current Budget Year Contingency\""
     },
@@ -1618,7 +1636,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1797431404000,
+      "lastAt": 1797517804000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
