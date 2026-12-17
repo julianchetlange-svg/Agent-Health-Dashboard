@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797438766690,
+  "generatedAt": 1797509321377,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -26,7 +26,7 @@
         "github": "julianchetlange-svg/Current-Fleet-Assets",
         "gmail": "from:donotreply@fexa.io subject:\"Daily Fleet Asset Report\""
       },
-      "runCount": 46
+      "runCount": 47
     },
     {
       "id": "dvir-report-master",
@@ -89,7 +89,7 @@
         "github": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
         "gmail": "from:donotreply@fexa.io subject:\"Fleet Out Of Service\""
       },
-      "runCount": 44
+      "runCount": 45
     },
     {
       "id": "mtd-fuel-trends",
@@ -161,7 +161,7 @@
       "check": {
         "github": "julianchetlange-svg/Project-Summary-Progress"
       },
-      "runCount": 9
+      "runCount": 10
     },
     {
       "id": "bms-alert-report",
@@ -211,6 +211,246 @@
   ],
   "runs": [
     {
+      "agentId": "fleet-out-of-service",
+      "at": 1797503540000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/17, 4:32 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1797501790000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 12/17, 4:03 AM CT); contingency email and final publish still to come"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797498319000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/17, 3:05 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797462226000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/16, 5:03 PM CT): daily date sync (Fleet Cost per Mile / Hour, Fleet Spend YOY Report, Daily DVIR Analysis, Facilities Spend Dashboard)"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797433747000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/16, 9:09 AM CT) for Dec 15 alerts; \"EnTouch/BMS alerts updated - Tue Dec 15\" email sent 9:09 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1797427196000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 15 published on GitHub (push Wed 12/16, 7:19 AM CT); DVIR-REPORT-MASTER-2026-12-15.csv added to Drive 7:18 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797425471000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/16, 6:51 AM CT): daily date sync (Fleet Registration and Inspections)"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1797424647000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/16, 6:37 AM CT): scheduled refresh of PM Compliance, Facility & Fleet WO Age, Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets and 2027 CAPEX Budget"
+    },
+    {
+      "agentId": "registration-inspection-report",
+      "at": 1797424590000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/16, 6:36 AM CT) from the 12/16 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1797417060000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/16, 4:31 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797412208000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/16, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797375834000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/15, 5:03 PM CT): daily date sync (Fleet Work Order Follow-Up, PM Compliance Dashboard, Daily DVIR Analysis)"
+    },
+    {
+      "agentId": "fexa-open-wo-fleet",
+      "at": 1797369066000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/15, 3:11 PM CT): corrected 12/14 dashboard, rebuilt from resent report data"
+    },
+    {
+      "agentId": "pm-compliance-dashboard",
+      "at": 1797355329000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/15, 11:22 AM CT): weekly PM dashboard update for 12/14"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1797340682000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 14 published on GitHub (push Tue 12/15, 7:18 AM CT); DVIR-REPORT-MASTER-2026-12-14.csv added to Drive 7:16 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1797330912000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/15, 4:35 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797325802000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/15, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797289432000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 5:03 PM CT): daily date sync (Fleet Work Order Follow-Up, Daily DVIR Analysis, Facilities Work Order Follow-Up)"
+    },
+    {
+      "agentId": "fexa-facility-wo-followup",
+      "at": 1797265499000,
+      "status": "ok",
+      "summary": "Facilities WO Follow-Up page updated on GitHub (push Mon 12/14, 10:24 AM CT)"
+    },
+    {
+      "agentId": "fexa-open-wo-fleet",
+      "at": 1797265289000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 10:21 AM CT) with 12/14 weekly data"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1797262555000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 9:35 AM CT): scheduled refresh of Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets and Truck Utilization"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797260925000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 9:08 AM CT) for Dec 14 alerts; \"EnTouch/BMS alerts updated - Mon Dec 14\" email sent 9:08 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1797254287000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 12 published on GitHub (push Mon 12/14, 7:18 AM CT); DVIR-REPORT-MASTER-2026-12-12.csv added to Drive 7:16 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1797244101000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 4:28 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797239400000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/14, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1797157877000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sun 12/13, 4:31 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797153007000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sun 12/13, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797116621000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/12, 5:03 PM CT): daily date sync (Truck Utilization, Daily DVIR Analysis)"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797088123000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/12, 9:08 AM CT) for Dec 12 alerts; \"EnTouch/BMS alerts updated - Sat Dec 12\" email sent 9:08 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1797081369000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 11 published on GitHub (push Sat 12/12, 7:16 AM CT); DVIR-REPORT-MASTER-2026-12-11.csv added to Drive 7:14 AM CT"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1797071431000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/12, 4:30 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1797066602000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/12, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1797030239000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 5:03 PM CT): daily date sync (Daily DVIR Analysis)"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797001751000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 9:09 AM CT) for Dec 11 alerts; \"EnTouch/BMS alerts updated - Fri Dec 11\" email sent 9:09 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796995234000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 10 published on GitHub (push Fri 12/11, 7:20 AM CT); DVIR-REPORT-MASTER-2026-12-10.csv added to Drive 7:18 AM CT"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1796992717000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 6:38 AM CT): scheduled refresh of Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets, Project Summary, MTD Fuel Trends and Canyon Lake Schedule"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1796985322000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 4:35 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1796980206000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/11, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1796943849000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/10, 5:04 PM CT): daily date sync (Daily DVIR Analysis, MTD Fuel Trends)"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796928755000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 9 published on GitHub (push Thu 12/10, 12:52 PM CT)"
+    },
+    {
       "agentId": "project-summary-progress",
       "at": 1796920391000,
       "status": "ok",
@@ -223,16 +463,16 @@
       "summary": "Page updated on GitHub (push Thu 12/10, 9:09 AM CT) for Dec 9 alerts; \"EnTouch/BMS alerts updated - Wed Dec 9\" email sent 9:09 AM CT, after the page push"
     },
     {
-      "agentId": "dvir-report-master",
-      "at": 1796908672000,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-12-09.csv saved to Drive (Thu 12/10, 7:17 AM CT); GitHub dashboard push for December 9 not seen yet"
-    },
-    {
       "agentId": "mtd-fuel-trends",
       "at": 1796910838000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/10, 7:53 AM CT) for Nov 30\u2013Dec 6, November closed and December MTD started; \"Fuel Dashboard Updated \u2013 Week of Nov 30\u2013Dec 6, 2026\" email sent 7:55 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796908672000,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-09.csv saved to Drive (Thu 12/10, 7:17 AM CT); GitHub dashboard push for December 9 not seen yet"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -241,10 +481,22 @@
       "summary": "Page updated on GitHub (push Thu 12/10, 6:48 AM CT): daily date sync (Project Summary & Progress)"
     },
     {
+      "agentId": "fleet-out-of-service",
+      "at": 1796898872000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/10, 4:34 AM CT); Fexa email received 4:00 AM CT"
+    },
+    {
       "agentId": "project-summary-progress",
       "at": 1796896991000,
       "status": "ok",
       "summary": "Module export staged on GitHub (push Thu 12/10, 4:03 AM CT); contingency email and final publish still to come"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1796893804000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/10, 3:10 AM CT); Fexa email received 2:00 AM CT"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -253,16 +505,64 @@
       "summary": "Page updated on GitHub (push Wed 12/9, 5:03 PM CT): daily date sync (Daily DVIR Analysis)"
     },
     {
-      "agentId": "fleet-out-of-service",
-      "at": 1796898872000,
+      "agentId": "store-dev-fleet-update",
+      "at": 1796822759000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/10, 4:34 AM CT); Fexa email received 4:00 AM CT"
+      "summary": "Page updated on GitHub (push Wed 12/9, 7:25 AM CT): PM Compliance bullet adjusted per owner"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796822346000,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-08.csv saved to Drive (Wed 12/9, 7:15 AM CT); GitHub dashboard refreshed for December 8 inspections (push Wed 12/9, 7:19 AM CT)"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1796820515000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/9, 6:48 AM CT): daily date sync (Fleet Registration and Inspections)"
+    },
+    {
+      "agentId": "registration-inspection-report",
+      "at": 1796819766000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/9, 6:36 AM CT) from the 12/9 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1796816823000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/9, 5:47 AM CT): scheduled refresh"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1796812472000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/9, 4:34 AM CT); Fexa email received 4:00 AM CT"
     },
     {
       "agentId": "fexa-daily-fleet-asset",
-      "at": 1796893804000,
+      "at": 1796807414000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/10, 3:10 AM CT); Fexa email received 2:00 AM CT"
+      "summary": "Page updated on GitHub (push Wed 12/9, 3:10 AM CT); Fexa email received 2:00 AM CT"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1796771033000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/8, 5:03 PM CT): daily date sync"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1796742552000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/8, 9:09 AM CT) for Dec 8 alerts; \"BMS alerts updated\" email sent 9:09 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1796736280000,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-07.csv saved to Drive (Tue 12/8, 7:20 AM CT); GitHub dashboard refreshed for December 7 inspections (push Tue 12/8, 7:24 AM CT)"
     },
     {
       "agentId": "fleet-out-of-service",
@@ -907,12 +1207,6 @@
       "summary": "Page updated on GitHub (push Fri 11/20, 3:11 AM CT)"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1795129453000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/19, 5:04 PM CT)"
-    },
-    {
       "agentId": "project-summary-progress",
       "at": 1795106005000,
       "status": "ok",
@@ -1001,18 +1295,6 @@
       "at": 1794921614000,
       "status": "ok",
       "summary": "DVIR dashboard updated on GitHub (push Tue 11/17, 7:20 AM CT): November 16 inspections"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1794911667000,
-      "status": "ok",
-      "summary": "Fleet out of service snapshot for Nov 17 (push Tue 11/17, 4:34 AM CT)"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1794906656000,
-      "status": "ok",
-      "summary": "Daily update 2026-11-17 (push Tue 11/17, 3:10 AM CT)"
     },
     {
       "agentId": "pm-compliance-dashboard",
@@ -1289,282 +1571,6 @@
       "at": 1793026766000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Mon 10/26, 9:59 AM CT)"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1796736280000,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-12-07.csv saved to Drive (Tue 12/8, 7:20 AM CT); GitHub dashboard refreshed for December 7 inspections (push Tue 12/8, 7:24 AM CT)"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1796742552000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/8, 9:09 AM CT) for Dec 8 alerts; \"BMS alerts updated\" email sent 9:09 AM CT, after the page push"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1796807414000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 3:10 AM CT); Fexa email received 2:00 AM CT"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1796812472000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 4:34 AM CT); Fexa email received 4:00 AM CT"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1796771033000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/8, 5:03 PM CT): daily date sync"
-    },
-    {
-      "agentId": "store-dev-fleet-update",
-      "at": 1796816823000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 5:47 AM CT): scheduled refresh"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1796822346000,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-12-08.csv saved to Drive (Wed 12/9, 7:15 AM CT); GitHub dashboard refreshed for December 8 inspections (push Wed 12/9, 7:19 AM CT)"
-    },
-    {
-      "agentId": "registration-inspection-report",
-      "at": 1796819766000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 6:36 AM CT) from the 12/9 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1796820515000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 6:48 AM CT): daily date sync (Fleet Registration and Inspections)"
-    },
-    {
-      "agentId": "store-dev-fleet-update",
-      "at": 1796822759000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 7:25 AM CT): PM Compliance bullet adjusted per owner"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1796980206000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Fri 12/11, 3:10 AM CT); Fexa email received 2:00 AM CT"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1796985322000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Fri 12/11, 4:35 AM CT); Fexa email received 4:00 AM CT"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1796928755000,
-      "status": "ok",
-      "summary": "Daily DVIR analysis for December 9 published on GitHub (push Thu 12/10, 12:52 PM CT)"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1796943849000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/10, 5:04 PM CT): daily date sync (Daily DVIR Analysis, MTD Fuel Trends)"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1797001751000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Fri 12/11, 9:09 AM CT) for Dec 11 alerts; \"EnTouch/BMS alerts updated - Fri Dec 11\" email sent 9:09 AM CT, after the page push"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1796995234000,
-      "status": "ok",
-      "summary": "Daily DVIR analysis for December 10 published on GitHub (push Fri 12/11, 7:20 AM CT); DVIR-REPORT-MASTER-2026-12-10.csv added to Drive 7:18 AM CT"
-    },
-    {
-      "agentId": "store-dev-fleet-update",
-      "at": 1796992717000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Fri 12/11, 6:38 AM CT): scheduled refresh of Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets, Project Summary, MTD Fuel Trends and Canyon Lake Schedule"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1797066602000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Sat 12/12, 3:10 AM CT); Fexa email received 2:00 AM CT"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1797071431000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Sat 12/12, 4:30 AM CT); Fexa email received 4:00 AM CT"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1797030239000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Fri 12/11, 5:03 PM CT): daily date sync (Daily DVIR Analysis)"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1797081369000,
-      "status": "ok",
-      "summary": "Daily DVIR analysis for December 11 published on GitHub (push Sat 12/12, 7:16 AM CT); DVIR-REPORT-MASTER-2026-12-11.csv added to Drive 7:14 AM CT"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1797088123000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Sat 12/12, 9:08 AM CT) for Dec 12 alerts; \"EnTouch/BMS alerts updated - Sat Dec 12\" email sent 9:08 AM CT, after the page push"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1797153007000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Sun 12/13, 3:10 AM CT); Fexa email received 2:00 AM CT"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1797157877000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Sun 12/13, 4:31 AM CT); Fexa email received 4:00 AM CT"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1797116621000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Sat 12/12, 5:03 PM CT): daily date sync (Truck Utilization, Daily DVIR Analysis)"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1797239400000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Mon 12/14, 3:10 AM CT); Fexa email received 2:00 AM CT"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1797244101000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Mon 12/14, 4:28 AM CT); Fexa email received 4:00 AM CT"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1797254287000,
-      "status": "ok",
-      "summary": "Daily DVIR analysis for December 12 published on GitHub (push Mon 12/14, 7:18 AM CT); DVIR-REPORT-MASTER-2026-12-12.csv added to Drive 7:16 AM CT"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1797340682000,
-      "status": "ok",
-      "summary": "Daily DVIR analysis for December 14 published on GitHub (push Tue 12/15, 7:18 AM CT); DVIR-REPORT-MASTER-2026-12-14.csv added to Drive 7:16 AM CT"
-    },
-    {
-      "agentId": "fexa-open-wo-fleet",
-      "at": 1797265289000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Mon 12/14, 10:21 AM CT) with 12/14 weekly data"
-    },
-    {
-      "agentId": "fexa-facility-wo-followup",
-      "at": 1797265499000,
-      "status": "ok",
-      "summary": "Facilities WO Follow-Up page updated on GitHub (push Mon 12/14, 10:24 AM CT)"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1797260925000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Mon 12/14, 9:08 AM CT) for Dec 14 alerts; \"EnTouch/BMS alerts updated - Mon Dec 14\" email sent 9:08 AM CT, after the page push"
-    },
-    {
-      "agentId": "store-dev-fleet-update",
-      "at": 1797262555000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Mon 12/14, 9:35 AM CT): scheduled refresh of Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets and Truck Utilization"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1797325802000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/15, 3:10 AM CT); Fexa email received 2:00 AM CT"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1797330912000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/15, 4:35 AM CT); Fexa email received 4:00 AM CT"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1797289432000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Mon 12/14, 5:03 PM CT): daily date sync (Fleet Work Order Follow-Up, Daily DVIR Analysis, Facilities Work Order Follow-Up)"
-    },
-    {
-      "agentId": "pm-compliance-dashboard",
-      "at": 1797355329000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/15, 11:22 AM CT): weekly PM dashboard update for 12/14"
-    },
-    {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1797412208000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 3:10 AM CT); Fexa email received 2:00 AM CT"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1797417060000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 4:31 AM CT); Fexa email received 4:00 AM CT"
-    },
-    {
-      "agentId": "fexa-open-wo-fleet",
-      "at": 1797369066000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/15, 3:11 PM CT): corrected 12/14 dashboard, rebuilt from resent report data"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1797375834000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/15, 5:03 PM CT): daily date sync (Fleet Work Order Follow-Up, PM Compliance Dashboard, Daily DVIR Analysis)"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1797427196000,
-      "status": "ok",
-      "summary": "Daily DVIR analysis for December 15 published on GitHub (push Wed 12/16, 7:19 AM CT); DVIR-REPORT-MASTER-2026-12-15.csv added to Drive 7:18 AM CT"
-    },
-    {
-      "agentId": "registration-inspection-report",
-      "at": 1797424590000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 6:36 AM CT) from the 12/16 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1797425471000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 6:51 AM CT): daily date sync (Fleet Registration and Inspections)"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1797433747000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 9:09 AM CT) for Dec 15 alerts; \"EnTouch/BMS alerts updated - Tue Dec 15\" email sent 9:09 AM CT, after the page push"
-    },
-    {
-      "agentId": "store-dev-fleet-update",
-      "at": 1797424647000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 6:37 AM CT): scheduled refresh of PM Compliance, Facility & Fleet WO Age, Agent Health, Daily DVIR, Fleet Out of Service, Current Fleet Assets and 2027 CAPEX Budget"
     }
   ],
   "inputs": [
@@ -1572,7 +1578,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1797421266000,
+      "lastAt": 1797506840000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
@@ -1580,7 +1586,7 @@
       "id": "mtd-fill-rite",
       "agentId": "mtd-fuel-trends",
       "name": "Fill-Rite daily report",
-      "lastAt": 1797379519000,
+      "lastAt": 1797465917000,
       "maxQuietHours": 36,
       "gmail": "from:info@fuelcloud.com subject:\"Fill-Rite Report\""
     },
@@ -1588,7 +1594,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1797385833000,
+      "lastAt": 1797472258000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
@@ -1596,7 +1602,7 @@
       "id": "psp-module",
       "agentId": "project-summary-progress",
       "name": "Fexa Project Report - Module",
-      "lastAt": 1796896845000,
+      "lastAt": 1797501635000,
       "maxQuietHours": 192,
       "gmail": "from:donotreply@fexa.io subject:\"Project Report - Module\""
     },
