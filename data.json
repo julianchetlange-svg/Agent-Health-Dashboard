@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797854914360,
+  "generatedAt": 1797870777342,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 42
+      "runCount": 43
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -56,7 +56,7 @@
       "check": {
         "github": "julianchetlange-svg/Facilities-WO-Follow-Up-Report"
       },
-      "runCount": 8
+      "runCount": 9
     },
     {
       "id": "fexa-open-wo-fleet",
@@ -70,7 +70,7 @@
       "check": {
         "github": "julianchetlange-svg/Fleet-WO-Follow-Up"
       },
-      "runCount": 9
+      "runCount": 10
     },
     {
       "id": "fleet-out-of-service",
@@ -118,7 +118,7 @@
       "check": {
         "github": "julianchetlange-svg/PM-Compliance-Dashboard"
       },
-      "runCount": 8
+      "runCount": 9
     },
     {
       "id": "registration-inspection-report",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 31
+      "runCount": 32
     },
     {
       "id": "store-dev-fleet-update",
@@ -206,7 +206,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Development-Fleet-Update"
       },
-      "runCount": 11
+      "runCount": 12
     }
   ],
   "runs": [
@@ -299,12 +299,6 @@
       "at": 1793978197000,
       "status": "ok",
       "summary": "Report updated on GitHub (push Fri 11/6, 9:16 AM CT)"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1793995139000,
-      "status": "ok",
-      "summary": "BMS page updated on GitHub (push Fri 11/6, 1:58 PM CT); alert email sent 1:58 PM CT"
     },
     {
       "agentId": "bms-alert-report",
@@ -455,12 +449,6 @@
       "at": 1794855381000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Mon 11/16, 12:56 PM CT): 9 adjusted no-WO assets removed from overdue list"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1794921614000,
-      "status": "ok",
-      "summary": "DVIR dashboard updated on GitHub (push Tue 11/17, 7:20 AM CT): November 16 inspections"
     },
     {
       "agentId": "bms-alert-report",
@@ -1595,6 +1583,42 @@
       "at": 1797849043000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Mon 12/21, 4:30 AM CT): Update fleet out-of-service report for December 21, 2026"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1797859209000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 19 published on GitHub (push Mon 12/21, 7:20 AM CT); DVIR-REPORT-MASTER-2026-12-19.csv added to Drive 7:18 AM CT"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797865432000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/21, 9:03 AM CT) for Dec 21 alerts; \"EnTouch/BMS alerts updated - Mon Dec 21\" email sent 9:04 AM CT, after the page push"
+    },
+    {
+      "agentId": "pm-compliance-dashboard",
+      "at": 1797868419000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/21, 9:53 AM CT): weekly PM dashboard update for 12/21"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1797870155000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/21, 10:22 AM CT): owner update on Springtown plans submitted to City of Reno 12/18"
+    },
+    {
+      "agentId": "fexa-facility-wo-followup",
+      "at": 1797870247000,
+      "status": "ok",
+      "summary": "Facilities WO Follow-Up page updated on GitHub (push Mon 12/21, 10:24 AM CT): weekly refresh from the 12/21 report"
+    },
+    {
+      "agentId": "fexa-open-wo-fleet",
+      "at": 1797870248000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/21, 10:24 AM CT): dashboard rebuilt with 12/21/2026 weekly data"
     }
   ],
   "inputs": [
@@ -1642,7 +1666,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1797690604000,
+      "lastAt": 1797863406000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
