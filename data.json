@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797941316978,
+  "generatedAt": 1797957169474,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 43
+      "runCount": 44
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 32
+      "runCount": 33
     },
     {
       "id": "store-dev-fleet-update",
@@ -299,12 +299,6 @@
       "at": 1793978197000,
       "status": "ok",
       "summary": "Report updated on GitHub (push Fri 11/6, 9:16 AM CT)"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1794064211000,
-      "status": "ok",
-      "summary": "BMS page updated on GitHub (push Sat 11/7, 9:10 AM CT), backfilled the missing Nov 5 report; \"EnTouch/BMS alerts updated\" email sent 9:10 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
@@ -461,12 +455,6 @@
       "at": 1794928327000,
       "status": "ok",
       "summary": "\"EnTouch/BMS alerts updated - Tue Nov 17\" email sent (Tue 11/17, 9:12 AM CT), after the page push"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1794928448292,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-16.csv saved to Drive (Tue 11/17, 7:14 AM CT)"
     },
     {
       "agentId": "registration-inspection-report",
@@ -1637,6 +1625,18 @@
       "at": 1797885288000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Mon 12/21, 2:34 PM CT): Forklift Utilization: Ron approved, status In Progress (owner update)"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1797951822000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/22, 9:03 AM CT) for Dec 22 alerts; \"EnTouch/BMS alerts updated - Tue Dec 22\" email sent 9:03 AM CT, after the page push"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1797945563000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 21 published on GitHub (push Tue 12/22, 7:19 AM CT); DVIR-REPORT-MASTER-2026-12-21.csv added to Drive 7:17 AM CT"
     }
   ],
   "inputs": [
@@ -1644,7 +1644,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1797681648000,
+      "lastAt": 1797945402000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
@@ -1660,7 +1660,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1797904195000,
+      "lastAt": 1797956313000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
@@ -1684,7 +1684,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1797863406000,
+      "lastAt": 1797949804000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
