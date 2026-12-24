@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798114200000,
+  "generatedAt": 1798129964583,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 45
+      "runCount": 46
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -104,7 +104,7 @@
         "github": "julianchetlange-svg/MTD-Fuel-Trends",
         "gmailSent": "subject:\"Fuel Dashboard Updated\" in:sent"
       },
-      "runCount": 9
+      "runCount": 10
     },
     {
       "id": "pm-compliance-dashboard",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 34
+      "runCount": 35
     },
     {
       "id": "store-dev-fleet-update",
@@ -325,12 +325,6 @@
       "summary": "Facilities WO Follow-Up page updated on GitHub (push Mon 11/9, 10:25 AM CT)"
     },
     {
-      "agentId": "bms-alert-report",
-      "at": 1794323608000,
-      "status": "ok",
-      "summary": "BMS page updated on GitHub (push Tue 11/10, 9:13 AM CT); \"BMS alerts updated\" email sent 9:13 AM CT, after the page push. Report date is Mon 11/9 although the 11/10 Active Alerts CSV arrived at 8:30 AM CT"
-    },
-    {
       "agentId": "mtd-fuel-trends",
       "at": 1794328232000,
       "status": "ok",
@@ -461,12 +455,6 @@
       "at": 1795082588000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 11/19, 4:03 AM CT)"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1795097325000,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-18.xlsx saved to Drive (Thu 11/19, 8:04 AM CT); dashboard updated on GitHub (push Thu 11/19, 8:08 AM CT)"
     },
     {
       "agentId": "mtd-fuel-trends",
@@ -1661,6 +1649,24 @@
       "at": 1798067043000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Wed 12/23, 5:04 PM CT): Daily date sync (Daily DVIR Analysis, Facilities Work Order Follow-Up)"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1798118208000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 23 published on GitHub (push Thu 12/24, 7:16 AM CT); DVIR-REPORT-MASTER-2026-12-23.csv added to Drive 7:15 AM CT"
+    },
+    {
+      "agentId": "mtd-fuel-trends",
+      "at": 1798119209000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/24, 7:33 AM CT) for Dec 14–20; \"Fuel Dashboard Updated – Week of Dec 14–Dec 20, 2026\" email sent 7:34 AM CT, after the page push"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1798124627000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/24, 9:03 AM CT) for Dec 24 alerts; \"EnTouch/BMS alerts updated - Thu Dec 24\" email sent 9:03 AM CT, after the page push"
     }
   ],
   "inputs": [
@@ -1700,7 +1706,7 @@
       "id": "psp-contingency",
       "agentId": "project-summary-progress",
       "name": "Fexa Current Budget Year Contingency",
-      "lastAt": 1797525021000,
+      "lastAt": 1798129822000,
       "maxQuietHours": 192,
       "gmail": "from:donotreply@fexa.io subject:\"Current Budget Year Contingency\""
     },
@@ -1708,7 +1714,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1798036203000,
+      "lastAt": 1798122604000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
