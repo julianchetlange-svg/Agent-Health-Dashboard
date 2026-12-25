@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798200514243,
+  "generatedAt": 1798216359619,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 46
+      "runCount": 47
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 35
+      "runCount": 36
     },
     {
       "id": "store-dev-fleet-update",
@@ -206,7 +206,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Development-Fleet-Update"
       },
-      "runCount": 13
+      "runCount": 14
     }
   ],
   "runs": [
@@ -355,12 +355,6 @@
       "summary": "\"Registration & Inspection Report\" email sent (Wed 11/11, 6:38 AM CT), after the page push"
     },
     {
-      "agentId": "bms-alert-report",
-      "at": 1794410597000,
-      "status": "ok",
-      "summary": "BMS page updated on GitHub (push Wed 11/11, 9:23 AM CT); \"EnTouch/BMS alerts updated - Tue Nov 10\" email sent 9:23 AM CT, after the page push. Report date is Tue 11/10 although the 11/11 Active Alerts CSV arrived at 8:30 AM CT"
-    },
-    {
       "agentId": "project-summary-progress",
       "at": 1794477790000,
       "status": "ok",
@@ -473,12 +467,6 @@
       "at": 1795106005000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 11/19, 10:33 AM CT): rebuild after the 10:30 AM Contingency email"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1795211193000,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-19.xlsx saved to Drive (Fri 11/20, 4:03 PM CT); dashboard updated on GitHub (push Fri 11/20, 3:46 PM CT)"
     },
     {
       "agentId": "bms-alert-report",
@@ -1609,16 +1597,16 @@
       "summary": "Page updated on GitHub (push Wed 12/23, 9:13 AM CT) for Dec 23 alerts; \"BMS alerts updated\" email sent 9:14 AM CT, after the page push"
     },
     {
+      "agentId": "report-hub-date-updater",
+      "at": 1798067043000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/23, 5:04 PM CT): Daily date sync (Daily DVIR Analysis, Facilities Work Order Follow-Up)"
+    },
+    {
       "agentId": "fexa-daily-fleet-asset",
       "at": 1798103111000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/24, 3:05 AM CT): Daily update 2026-12-24"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1798108056000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/24, 4:27 AM CT): Update fleet out-of-service report for December 24, 2026"
     },
     {
       "agentId": "project-summary-progress",
@@ -1627,10 +1615,10 @@
       "summary": "Module export staged on GitHub (push Thu 12/24, 4:03 AM CT): 1 closed, 1 flags; contingency email and final publish still to come"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1798067043000,
+      "agentId": "fleet-out-of-service",
+      "at": 1798108056000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/23, 5:04 PM CT): Daily date sync (Daily DVIR Analysis, Facilities Work Order Follow-Up)"
+      "summary": "Page updated on GitHub (push Thu 12/24, 4:27 AM CT): Update fleet out-of-service report for December 24, 2026"
     },
     {
       "agentId": "dvir-report-master",
@@ -1657,6 +1645,12 @@
       "summary": "Project Summary Report published on GitHub (push Thu 12/24, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
     },
     {
+      "agentId": "report-hub-date-updater",
+      "at": 1798153453000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 12/24, 5:04 PM CT): Daily date sync (Daily DVIR Analysis, MTD Fuel Trends, Project Summary & Progress)"
+    },
+    {
       "agentId": "fexa-daily-fleet-asset",
       "at": 1798189517000,
       "status": "ok",
@@ -1669,10 +1663,22 @@
       "summary": "Page updated on GitHub (push Fri 12/25, 4:34 AM CT): Update fleet out-of-service report for December 25, 2026"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1798153453000,
+      "agentId": "store-dev-fleet-update",
+      "at": 1798202279000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/24, 5:04 PM CT): Daily date sync (Daily DVIR Analysis, MTD Fuel Trends, Project Summary & Progress)"
+      "summary": "Page updated on GitHub (push Fri 12/25, 6:37 AM CT): scheduled refresh 2026-12-25"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1798204845754,
+      "status": "ok",
+      "summary": "DVIR-REPORT-MASTER-2026-12-24.csv added to Drive (Fri 12/25, 7:20 AM CT); GitHub page and report hub not yet updated for December 24"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1798211027000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Fri 12/25, 9:03 AM CT) for Dec 25 alerts; \"EnTouch/BMS alerts updated - Fri Dec 25\" email sent 9:03 AM CT, after the page push"
     }
   ],
   "inputs": [
@@ -1720,7 +1726,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1798122604000,
+      "lastAt": 1798209004000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
