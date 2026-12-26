@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798286919378,
+  "generatedAt": 1798302763310,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -192,7 +192,7 @@
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 36
+      "runCount": 37
     },
     {
       "id": "store-dev-fleet-update",
@@ -365,12 +365,6 @@
       "at": 1794490540000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 11/12, 7:34 AM CT) for Nov 2–8; \"Fuel Dashboard Updated – Week of Nov 2–Nov 8, 2026\" email sent 7:35 AM CT, after the page push"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1794496989000,
-      "status": "ok",
-      "summary": "BMS page updated on GitHub (push Thu 11/12, 9:23 AM CT); \"EnTouch/BMS alerts updated - Thu Nov 12\" email sent 9:23 AM CT, after the page push. Report date matches the 8:30 AM CT Active Alerts CSV"
     },
     {
       "agentId": "project-summary-progress",
@@ -1679,6 +1673,12 @@
       "at": 1798280851000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Sat 12/26, 4:27 AM CT): Update fleet out-of-service report for December 26, 2026"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1798297441000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/26, 9:04 AM CT) for Dec 26 alerts; \"EnTouch/BMS alerts updated - Sat Dec 26\" email sent 9:04 AM CT, after the page push"
     }
   ],
   "inputs": [
@@ -1686,7 +1686,7 @@
       "id": "mtd-wex",
       "agentId": "mtd-fuel-trends",
       "name": "WEX fuel card report",
-      "lastAt": 1798198587000,
+      "lastAt": 1798288338000,
       "maxQuietHours": 72,
       "gmail": "from:onlineservices@wexinc.com"
     },
@@ -1726,7 +1726,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1798209004000,
+      "lastAt": 1798295405000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
