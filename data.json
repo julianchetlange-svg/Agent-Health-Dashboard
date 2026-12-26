@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798216359619,
+  "generatedAt": 1798286919378,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -26,7 +26,7 @@
         "github": "julianchetlange-svg/Current-Fleet-Assets",
         "gmail": "from:donotreply@fexa.io subject:\"Daily Fleet Asset Report\""
       },
-      "runCount": 55
+      "runCount": 56
     },
     {
       "id": "dvir-report-master",
@@ -89,7 +89,7 @@
         "github": "julianchetlange-svg/Fleet-Out-of-Service-Tracking",
         "gmail": "from:donotreply@fexa.io subject:\"Fleet Out Of Service\""
       },
-      "runCount": 53
+      "runCount": 54
     },
     {
       "id": "mtd-fuel-trends",
@@ -547,22 +547,10 @@
       "summary": "Page updated on GitHub (push Wed 11/25, 10:03 AM CT) for Nov 24 alerts; \"EnTouch/BMS alerts updated - Tue Nov 24\" email sent 10:03 AM CT, after the page push"
     },
     {
-      "agentId": "fexa-daily-fleet-asset",
-      "at": 1795684264000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/26, 3:11 AM CT)"
-    },
-    {
       "agentId": "project-summary-progress",
       "at": 1795687386000,
       "status": "ok",
       "summary": "Module export staged on GitHub (push Thu 11/26, 4:03 AM CT); contingency email and final publish still to come"
-    },
-    {
-      "agentId": "fleet-out-of-service",
-      "at": 1795689462000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/26, 4:37 AM CT)"
     },
     {
       "agentId": "dvir-report-master",
@@ -1679,6 +1667,18 @@
       "at": 1798211027000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Fri 12/25, 9:03 AM CT) for Dec 25 alerts; \"EnTouch/BMS alerts updated - Fri Dec 25\" email sent 9:03 AM CT, after the page push"
+    },
+    {
+      "agentId": "fexa-daily-fleet-asset",
+      "at": 1798275909000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/26, 3:05 AM CT): Daily update 2026-12-26"
+    },
+    {
+      "agentId": "fleet-out-of-service",
+      "at": 1798280851000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Sat 12/26, 4:27 AM CT): Update fleet out-of-service report for December 26, 2026"
     }
   ],
   "inputs": [
@@ -1694,7 +1694,7 @@
       "id": "mtd-fill-rite",
       "agentId": "mtd-fuel-trends",
       "name": "Fill-Rite daily report",
-      "lastAt": 1798157117000,
+      "lastAt": 1798243512000,
       "maxQuietHours": 36,
       "gmail": "from:info@fuelcloud.com subject:\"Fill-Rite Report\""
     },
@@ -1702,7 +1702,7 @@
       "id": "mtd-suncoast",
       "agentId": "mtd-fuel-trends",
       "name": "Suncoast price quote",
-      "lastAt": 1798163840000,
+      "lastAt": 1798249336000,
       "maxQuietHours": 72,
       "gmail": "from:pricing@suncoastresources.com"
     },
