@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798459741002,
+  "generatedAt": 1798475572634,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 47
+      "runCount": 48
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -56,7 +56,7 @@
       "check": {
         "github": "julianchetlange-svg/Facilities-WO-Follow-Up-Report"
       },
-      "runCount": 10
+      "runCount": 11
     },
     {
       "id": "fexa-open-wo-fleet",
@@ -70,7 +70,7 @@
       "check": {
         "github": "julianchetlange-svg/Fleet-WO-Follow-Up"
       },
-      "runCount": 10
+      "runCount": 11
     },
     {
       "id": "fleet-out-of-service",
@@ -118,7 +118,7 @@
       "check": {
         "github": "julianchetlange-svg/PM-Compliance-Dashboard"
       },
-      "runCount": 9
+      "runCount": 10
     },
     {
       "id": "registration-inspection-report",
@@ -206,7 +206,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Development-Fleet-Update"
       },
-      "runCount": 14
+      "runCount": 15
     }
   ],
   "runs": [
@@ -467,12 +467,6 @@
       "at": 1795273779000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Sat 11/21, 9:09 AM CT) for Nov 20 alerts; \"EnTouch/BMS alerts updated - Fri Nov 20\" email sent 9:09 AM CT, after the page push"
-    },
-    {
-      "agentId": "dvir-report-master",
-      "at": 1795277076000,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-20.csv saved to Drive (Sat 11/21, 9:59 AM CT); dashboard updated on GitHub (push Sat 11/21, 10:04 AM CT)"
     },
     {
       "agentId": "dvir-report-master",
@@ -1679,6 +1673,36 @@
       "at": 1798453598000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Mon 12/28, 4:26 AM CT): Update fleet out-of-service report for December 28, 2026"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1798463840000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 26 published on GitHub (push Mon 12/28, 7:17 AM CT); DVIR-REPORT-MASTER-2026-12-26.csv added to Drive 7:16 AM CT"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1798472195000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/28, 9:36 AM CT): scheduled refresh of Agent Health, Daily DVIR, Fleet Out of Service and Current Fleet Assets"
+    },
+    {
+      "agentId": "pm-compliance-dashboard",
+      "at": 1798473234000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/28, 9:53 AM CT): weekly PM dashboard update for 12/28"
+    },
+    {
+      "agentId": "fexa-open-wo-fleet",
+      "at": 1798474948000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/28, 10:22 AM CT): dashboard rebuilt with 12/28/2026 weekly data"
+    },
+    {
+      "agentId": "fexa-facility-wo-followup",
+      "at": 1798475031000,
+      "status": "ok",
+      "summary": "Facilities WO Follow-Up page updated on GitHub (push Mon 12/28, 10:23 AM CT): weekly refresh from the 12/28 report"
     }
   ],
   "inputs": [
@@ -1726,7 +1750,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1798295405000,
+      "lastAt": 1798468208000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
