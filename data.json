@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798632519684,
+  "generatedAt": 1798648372273,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -20,7 +20,7 @@
           3,
           30
         ],
-        "label": "2:30\u20133:00 AM CT"
+        "label": "2:30–3:00 AM CT"
       },
       "check": {
         "github": "julianchetlange-svg/Current-Fleet-Assets",
@@ -42,7 +42,7 @@
         "github": "julianchetlange-svg/Daily-DVIR-Analysis"
       },
       "repo": "julianchetlange-svg/Daily-DVIR-Analysis",
-      "runCount": 49
+      "runCount": 50
     },
     {
       "id": "fexa-facility-wo-followup",
@@ -133,7 +133,7 @@
         "github": "julianchetlange-svg/Fleet-Registration-and-Inspection",
         "gmailSent": "subject:\"Registration & Inspection Report\" in:sent"
       },
-      "runCount": 9
+      "runCount": 10
     },
     {
       "id": "report-hub-date-updater",
@@ -147,7 +147,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Dev-Facility-Fleet-Landing-Page"
       },
-      "runCount": 51
+      "runCount": 52
     },
     {
       "id": "project-summary-progress",
@@ -186,13 +186,13 @@
           11,
           0
         ],
-        "label": "9:00 AM CT, Mon\u2013Sat"
+        "label": "9:00 AM CT, Mon–Sat"
       },
       "check": {
         "github": "julianchetlange-svg/BMS-Alert-Report",
         "gmailSent": "subject:\"BMS alerts updated\" in:sent -subject:Test"
       },
-      "runCount": 38
+      "runCount": 39
     },
     {
       "id": "store-dev-fleet-update",
@@ -206,7 +206,7 @@
       "check": {
         "github": "julianchetlange-svg/Store-Development-Fleet-Update"
       },
-      "runCount": 15
+      "runCount": 16
     }
   ],
   "runs": [
@@ -244,7 +244,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1793279294000,
       "status": "warn",
-      "summary": "Week of Oct 19\u201325 loaded and summary emailed. Oct 11 is missing from the source files, and the on-site averages are still through Oct 10."
+      "summary": "Week of Oct 19–25 loaded and summary emailed. Oct 11 is missing from the source files, and the on-site averages are still through Oct 10."
     },
     {
       "agentId": "project-summary-progress",
@@ -340,7 +340,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1794330419000,
       "status": "ok",
-      "summary": "Email sent: \"Fuel Dashboard Updated \u2013 Oct 26\u2013Nov 5, 2026 (October Closed, November MTD Started)\" (Tue 11/10, 11:06 AM CT)"
+      "summary": "Email sent: \"Fuel Dashboard Updated – Oct 26–Nov 5, 2026 (October Closed, November MTD Started)\" (Tue 11/10, 11:06 AM CT)"
     },
     {
       "agentId": "registration-inspection-report",
@@ -364,19 +364,13 @@
       "agentId": "mtd-fuel-trends",
       "at": 1794490540000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/12, 7:34 AM CT) for Nov 2\u20138; \"Fuel Dashboard Updated \u2013 Week of Nov 2\u2013Nov 8, 2026\" email sent 7:35 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 11/12, 7:34 AM CT) for Nov 2–8; \"Fuel Dashboard Updated – Week of Nov 2–Nov 8, 2026\" email sent 7:35 AM CT, after the page push"
     },
     {
       "agentId": "project-summary-progress",
       "at": 1794501191000,
       "status": "ok",
       "summary": "Project Summary Report 2026-11-12 published on GitHub (push Thu 11/12, 10:33 AM CT), after the 10:30 AM Contingency email"
-    },
-    {
-      "agentId": "bms-alert-report",
-      "at": 1794842658000,
-      "status": "ok",
-      "summary": "BMS page updated on GitHub (push Mon 11/16, 9:24 AM CT); \"EnTouch/BMS alerts updated - Mon Nov 16\" email sent 9:24 AM CT, after the push"
     },
     {
       "agentId": "pm-compliance-dashboard",
@@ -430,7 +424,7 @@
       "agentId": "registration-inspection-report",
       "at": 1795005456000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 11/18, 6:37 AM CT); \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 11/18, 6:37 AM CT); \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
     },
     {
       "agentId": "project-summary-progress",
@@ -442,7 +436,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1795099210000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/19, 8:40 AM CT) for Nov 9\u201315; \"Fuel Dashboard Updated \u2013 Week of Nov 9\u2013Nov 15, 2026\" email sent 8:41 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 11/19, 8:40 AM CT) for Nov 9–15; \"Fuel Dashboard Updated – Week of Nov 9–Nov 15, 2026\" email sent 8:41 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
@@ -493,16 +487,10 @@
       "summary": "Page updated on GitHub (push Mon 11/23, 3:42 PM CT)"
     },
     {
-      "agentId": "dvir-report-master",
-      "at": 1795526595000,
-      "status": "ok",
-      "summary": "DVIR-REPORT-MASTER-2026-11-23.csv saved to Drive (Tue 11/24, 7:18 AM CT); dashboard updated on GitHub (push Tue 11/24, 7:23 AM CT) for November 23 DVIR"
-    },
-    {
       "agentId": "registration-inspection-report",
       "at": 1795610246000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 11/25, 6:37 AM CT) from the 11/25 Fexa export; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 11/25, 6:37 AM CT) from the 11/25 Fexa export; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
     },
     {
       "agentId": "dvir-report-master",
@@ -538,7 +526,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1795700028000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/26, 7:33 AM CT) for Nov 16\u201322; \"Fuel Dashboard Updated \u2013 Week of Nov 16\u2013Nov 22, 2026\" email sent 7:34 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 11/26, 7:33 AM CT) for Nov 16–22; \"Fuel Dashboard Updated – Week of Nov 16–Nov 22, 2026\" email sent 7:34 AM CT, after the page push"
     },
     {
       "agentId": "project-summary-progress",
@@ -631,12 +619,6 @@
       "summary": "DVIR-REPORT-MASTER-2026-11-30.csv saved to Drive (Tue 12/1, 7:18 AM CT); dashboard updated on GitHub (push Tue 12/1, 7:22 AM CT) for November 30 inspections"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1796166263000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/01, 5:04 PM CT)"
-    },
-    {
       "agentId": "fexa-daily-fleet-asset",
       "at": 1796202627000,
       "status": "ok",
@@ -652,7 +634,7 @@
       "agentId": "registration-inspection-report",
       "at": 1796215070000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/2, 6:37 AM CT) from the 12/2 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:38 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/2, 6:37 AM CT) from the 12/2 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:38 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -730,7 +712,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1796322404000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/3, 12:26 PM CT) for Nov 23\u201329; \"Fuel Dashboard Updated \u2013 Week of Nov 23\u2013Nov 29, 2026\" email sent 12:27 PM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/3, 12:26 PM CT) for Nov 23–29; \"Fuel Dashboard Updated – Week of Nov 23–Nov 29, 2026\" email sent 12:27 PM CT, after the page push"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -922,7 +904,7 @@
       "agentId": "registration-inspection-report",
       "at": 1796819766000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 6:36 AM CT) from the 12/9 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/9, 6:36 AM CT) from the 12/9 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -982,7 +964,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1796910838000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/10, 7:53 AM CT) for Nov 30\u2013Dec 6, November closed and December MTD started; \"Fuel Dashboard Updated \u2013 Week of Nov 30\u2013Dec 6, 2026\" email sent 7:55 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/10, 7:53 AM CT) for Nov 30–Dec 6, November closed and December MTD started; \"Fuel Dashboard Updated – Week of Nov 30–Dec 6, 2026\" email sent 7:55 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
@@ -1186,7 +1168,7 @@
       "agentId": "registration-inspection-report",
       "at": 1797424590000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 6:36 AM CT) from the 12/16 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/16, 6:36 AM CT) from the 12/16 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -1246,13 +1228,13 @@
       "agentId": "mtd-fuel-trends",
       "at": 1797515525000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/17, 7:52 AM CT) for Dec 7\u201313; \"Fuel Dashboard Updated \u2013 Week of Dec 7\u2013Dec 13, 2026\" email sent 7:53 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/17, 7:52 AM CT) for Dec 7–13; \"Fuel Dashboard Updated – Week of Dec 7–Dec 13, 2026\" email sent 7:53 AM CT, after the page push"
     },
     {
       "agentId": "mtd-fuel-trends",
       "at": 1797516100000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/17, 8:01 AM CT): December forecast revised per owner request; \"Fuel Dashboard Updated (Revised) \u2013 Week of Dec 7\u2013Dec 13, 2026\" email sent 8:03 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/17, 8:01 AM CT): December forecast revised per owner request; \"Fuel Dashboard Updated (Revised) – Week of Dec 7–Dec 13, 2026\" email sent 8:03 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
@@ -1468,7 +1450,7 @@
       "agentId": "registration-inspection-report",
       "at": 1798029394000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/23, 6:36 AM CT) from the 12/23 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/23, 6:36 AM CT) from the 12/23 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -1534,7 +1516,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1798119209000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/24, 7:33 AM CT) for Dec 14\u201320; \"Fuel Dashboard Updated \u2013 Week of Dec 14\u2013Dec 20, 2026\" email sent 7:34 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/24, 7:33 AM CT) for Dec 14–20; \"Fuel Dashboard Updated – Week of Dec 14–Dec 20, 2026\" email sent 7:34 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
@@ -1657,6 +1639,12 @@
       "summary": "Facilities WO Follow-Up page updated on GitHub (push Mon 12/28, 10:23 AM CT): weekly refresh from the 12/28 report"
     },
     {
+      "agentId": "report-hub-date-updater",
+      "at": 1798499051000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Mon 12/28, 6:24 PM CT): Daily date sync (Fleet Work Order Follow-Up, PM Compliance Dashboard, Daily DVIR Analysis, Facilities Work Order Follow-Up)"
+    },
+    {
       "agentId": "fexa-daily-fleet-asset",
       "at": 1798535119000,
       "status": "ok",
@@ -1667,12 +1655,6 @@
       "at": 1798540525000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Tue 12/29, 4:35 AM CT): Update fleet out-of-service report for December 29, 2026"
-    },
-    {
-      "agentId": "report-hub-date-updater",
-      "at": 1798499051000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Mon 12/28, 6:24 PM CT): Daily date sync (Fleet Work Order Follow-Up, PM Compliance Dashboard, Daily DVIR Analysis, Facilities Work Order Follow-Up)"
     },
     {
       "agentId": "dvir-report-master",
@@ -1687,6 +1669,12 @@
       "summary": "Page updated on GitHub (push Tue 12/29, 9:03 AM CT) for Dec 28 alerts; \"EnTouch/BMS alerts updated - Mon Dec 28\" email sent 9:04 AM CT, after the push"
     },
     {
+      "agentId": "report-hub-date-updater",
+      "at": 1798585444000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Tue 12/29, 5:04 PM CT): Daily date sync: Daily DVIR Analysis"
+    },
+    {
       "agentId": "fexa-daily-fleet-asset",
       "at": 1798621519000,
       "status": "ok",
@@ -1699,10 +1687,34 @@
       "summary": "Page updated on GitHub (push Wed 12/30, 4:35 AM CT): Update December 30 fleet report and archive closed work order 783869; Fexa email received 4:00 AM CT"
     },
     {
-      "agentId": "report-hub-date-updater",
-      "at": 1798585444000,
+      "agentId": "registration-inspection-report",
+      "at": 1798634185000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Tue 12/29, 5:04 PM CT): Daily date sync: Daily DVIR Analysis"
+      "summary": "Page updated on GitHub (push Wed 12/30, 6:36 AM CT): weekly data refresh from the 12/30 report; \"Registration & Inspection Report\" email sent 6:36 AM CT, after the page push"
+    },
+    {
+      "agentId": "store-dev-fleet-update",
+      "at": 1798634230000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/30, 6:37 AM CT): scheduled refresh of PM Compliance, Facility WO, Fleet WO, Agent Health, Daily DVIR, Fleet Out of Service and Current Fleet Assets"
+    },
+    {
+      "agentId": "report-hub-date-updater",
+      "at": 1798635087000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/30, 6:51 AM CT): Daily date sync: Fleet Registration and Inspections"
+    },
+    {
+      "agentId": "dvir-report-master",
+      "at": 1798636602000,
+      "status": "ok",
+      "summary": "Daily DVIR analysis for December 29 published on GitHub (push Wed 12/30, 7:16 AM CT); DVIR-REPORT-MASTER-2026-12-29.csv added to Drive 7:15 AM CT"
+    },
+    {
+      "agentId": "bms-alert-report",
+      "at": 1798643050000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Wed 12/30, 9:04 AM CT) for Dec 29 alerts; \"EnTouch/BMS alerts updated - Tue Dec 29\" email sent 9:04 AM CT, after the push"
     }
   ],
   "inputs": [
@@ -1750,7 +1762,7 @@
       "id": "bms-active-alerts",
       "agentId": "bms-alert-report",
       "name": "EnTouch Active Alerts CSV",
-      "lastAt": 1798554605000,
+      "lastAt": 1798641004000,
       "maxQuietHours": 50,
       "gmail": "subject:\"Active Alerts\" has:attachment filename:csv"
     }
