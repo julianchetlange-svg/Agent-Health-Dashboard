@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798734763788,
+  "generatedAt": 1798740503798,
   "agents": [
     {
       "id": "fexa-daily-fleet-asset",
@@ -20,7 +20,7 @@
           3,
           30
         ],
-        "label": "2:30–3:00 AM CT"
+        "label": "2:30\u20133:00 AM CT"
       },
       "check": {
         "github": "julianchetlange-svg/Current-Fleet-Assets",
@@ -186,7 +186,7 @@
           11,
           0
         ],
-        "label": "9:00 AM CT, Mon–Sat"
+        "label": "9:00 AM CT, Mon\u2013Sat"
       },
       "check": {
         "github": "julianchetlange-svg/BMS-Alert-Report",
@@ -244,13 +244,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1793279294000,
       "status": "warn",
-      "summary": "Week of Oct 19–25 loaded and summary emailed. Oct 11 is missing from the source files, and the on-site averages are still through Oct 10."
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1793641949000,
-      "status": "ok",
-      "summary": "Report published on GitHub (push Mon 11/2, 11:52 AM CT), first automated run"
+      "summary": "Week of Oct 19\u201325 loaded and summary emailed. Oct 11 is missing from the source files, and the on-site averages are still through Oct 10."
     },
     {
       "agentId": "fexa-open-wo-fleet",
@@ -289,24 +283,6 @@
       "summary": "Page updated on GitHub (push Wed 11/4, 3:14 PM CT)"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1793872982000,
-      "status": "ok",
-      "summary": "Report staged on GitHub (push Thu 11/5, 4:03 AM CT), Module export loaded"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1793978197000,
-      "status": "ok",
-      "summary": "Report updated on GitHub (push Fri 11/6, 9:16 AM CT)"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1794238983000,
-      "status": "ok",
-      "summary": "Repo updated on GitHub (push Mon 11/9, 9:43 AM CT): 113 Montgomery photos added to the 11/9 meeting notes"
-    },
-    {
       "agentId": "pm-compliance-dashboard",
       "at": 1794240212000,
       "status": "ok",
@@ -340,7 +316,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1794330419000,
       "status": "ok",
-      "summary": "Email sent: \"Fuel Dashboard Updated – Oct 26–Nov 5, 2026 (October Closed, November MTD Started)\" (Tue 11/10, 11:06 AM CT)"
+      "summary": "Email sent: \"Fuel Dashboard Updated \u2013 Oct 26\u2013Nov 5, 2026 (October Closed, November MTD Started)\" (Tue 11/10, 11:06 AM CT)"
     },
     {
       "agentId": "registration-inspection-report",
@@ -355,22 +331,10 @@
       "summary": "\"Registration & Inspection Report\" email sent (Wed 11/11, 6:38 AM CT), after the page push"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1794477790000,
-      "status": "ok",
-      "summary": "Module export staged on GitHub (push Thu 11/12, 4:03 AM CT): 11 closed, 0 flags"
-    },
-    {
       "agentId": "mtd-fuel-trends",
       "at": 1794490540000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/12, 7:34 AM CT) for Nov 2–8; \"Fuel Dashboard Updated – Week of Nov 2–Nov 8, 2026\" email sent 7:35 AM CT, after the page push"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1794501191000,
-      "status": "ok",
-      "summary": "Project Summary Report 2026-11-12 published on GitHub (push Thu 11/12, 10:33 AM CT), after the 10:30 AM Contingency email"
+      "summary": "Page updated on GitHub (push Thu 11/12, 7:34 AM CT) for Nov 2\u20138; \"Fuel Dashboard Updated \u2013 Week of Nov 2\u2013Nov 8, 2026\" email sent 7:35 AM CT, after the page push"
     },
     {
       "agentId": "pm-compliance-dashboard",
@@ -418,31 +382,19 @@
       "agentId": "registration-inspection-report",
       "at": 1795005456000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 11/18, 6:37 AM CT); \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1795082588000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/19, 4:03 AM CT)"
+      "summary": "Page updated on GitHub (push Wed 11/18, 6:37 AM CT); \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
     },
     {
       "agentId": "mtd-fuel-trends",
       "at": 1795099210000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/19, 8:40 AM CT) for Nov 9–15; \"Fuel Dashboard Updated – Week of Nov 9–Nov 15, 2026\" email sent 8:41 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 11/19, 8:40 AM CT) for Nov 9\u201315; \"Fuel Dashboard Updated \u2013 Week of Nov 9\u2013Nov 15, 2026\" email sent 8:41 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
       "at": 1795101850000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 11/19, 9:24 AM CT); \"EnTouch/BMS alerts updated - Wed Nov 18\" email sent 9:24 AM CT, after the page push"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1795106005000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/19, 10:33 AM CT): rebuild after the 10:30 AM Contingency email"
     },
     {
       "agentId": "bms-alert-report",
@@ -484,7 +436,7 @@
       "agentId": "registration-inspection-report",
       "at": 1795610246000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 11/25, 6:37 AM CT) from the 11/25 Fexa export; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 11/25, 6:37 AM CT) from the 11/25 Fexa export; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:37 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -499,12 +451,6 @@
       "summary": "Page updated on GitHub (push Wed 11/25, 10:03 AM CT) for Nov 24 alerts; \"EnTouch/BMS alerts updated - Tue Nov 24\" email sent 10:03 AM CT, after the page push"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1795687386000,
-      "status": "ok",
-      "summary": "Module export staged on GitHub (push Thu 11/26, 4:03 AM CT); contingency email and final publish still to come"
-    },
-    {
       "agentId": "dvir-report-master",
       "at": 1795699108000,
       "status": "ok",
@@ -514,13 +460,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1795700028000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/26, 7:33 AM CT) for Nov 16–22; \"Fuel Dashboard Updated – Week of Nov 16–Nov 22, 2026\" email sent 7:34 AM CT, after the page push"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1795710794000,
-      "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 11/26, 10:33 AM CT): Project Summary Report 2026-11-26, published after the 10:30 AM Contingency email"
+      "summary": "Page updated on GitHub (push Thu 11/26, 7:33 AM CT) for Nov 16\u201322; \"Fuel Dashboard Updated \u2013 Week of Nov 16\u2013Nov 22, 2026\" email sent 7:34 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -610,7 +550,7 @@
       "agentId": "registration-inspection-report",
       "at": 1796215070000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/2, 6:37 AM CT) from the 12/2 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:38 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/2, 6:37 AM CT) from the 12/2 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:38 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -637,12 +577,6 @@
       "summary": "Page updated on GitHub (push Thu 12/3, 3:10 AM CT); Fexa email received 2:00 AM CT"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1796292192000,
-      "status": "ok",
-      "summary": "Module export staged on GitHub (push Thu 12/3, 4:03 AM CT); contingency email and final publish still to come"
-    },
-    {
       "agentId": "fleet-out-of-service",
       "at": 1796293920000,
       "status": "ok",
@@ -667,16 +601,10 @@
       "summary": "Page updated on GitHub (push Thu 12/3, 9:24 AM CT) for Dec 2 alerts; \"EnTouch/BMS alerts updated - Thu Dec 3\" email sent 9:24 AM CT, after the page push"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1796315594000,
-      "status": "ok",
-      "summary": "Project Summary Report published on GitHub (push Thu 12/3, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
-    },
-    {
       "agentId": "mtd-fuel-trends",
       "at": 1796322404000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/3, 12:26 PM CT) for Nov 23–29; \"Fuel Dashboard Updated – Week of Nov 23–Nov 29, 2026\" email sent 12:27 PM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/3, 12:26 PM CT) for Nov 23\u201329; \"Fuel Dashboard Updated \u2013 Week of Nov 23\u2013Nov 29, 2026\" email sent 12:27 PM CT, after the page push"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -868,7 +796,7 @@
       "agentId": "registration-inspection-report",
       "at": 1796819766000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/9, 6:36 AM CT) from the 12/9 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/9, 6:36 AM CT) from the 12/9 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -901,12 +829,6 @@
       "summary": "Page updated on GitHub (push Thu 12/10, 3:10 AM CT); Fexa email received 2:00 AM CT"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1796896991000,
-      "status": "ok",
-      "summary": "Module export staged on GitHub (push Thu 12/10, 4:03 AM CT); contingency email and final publish still to come"
-    },
-    {
       "agentId": "fleet-out-of-service",
       "at": 1796898872000,
       "status": "ok",
@@ -928,19 +850,13 @@
       "agentId": "mtd-fuel-trends",
       "at": 1796910838000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/10, 7:53 AM CT) for Nov 30–Dec 6, November closed and December MTD started; \"Fuel Dashboard Updated – Week of Nov 30–Dec 6, 2026\" email sent 7:55 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/10, 7:53 AM CT) for Nov 30\u2013Dec 6, November closed and December MTD started; \"Fuel Dashboard Updated \u2013 Week of Nov 30\u2013Dec 6, 2026\" email sent 7:55 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
       "at": 1796915341000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/10, 9:09 AM CT) for Dec 9 alerts; \"EnTouch/BMS alerts updated - Wed Dec 9\" email sent 9:09 AM CT, after the page push"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1796920391000,
-      "status": "ok",
-      "summary": "Project Summary Report published on GitHub (push Thu 12/10, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
     },
     {
       "agentId": "dvir-report-master",
@@ -1132,7 +1048,7 @@
       "agentId": "registration-inspection-report",
       "at": 1797424590000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/16, 6:36 AM CT) from the 12/16 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/16, 6:36 AM CT) from the 12/16 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -1171,12 +1087,6 @@
       "summary": "Page updated on GitHub (push Thu 12/17, 3:05 AM CT); Fexa email received 2:00 AM CT"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1797501790000,
-      "status": "ok",
-      "summary": "Module export staged on GitHub (push Thu 12/17, 4:03 AM CT); contingency email and final publish still to come"
-    },
-    {
       "agentId": "fleet-out-of-service",
       "at": 1797503540000,
       "status": "ok",
@@ -1192,25 +1102,19 @@
       "agentId": "mtd-fuel-trends",
       "at": 1797515525000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/17, 7:52 AM CT) for Dec 7–13; \"Fuel Dashboard Updated – Week of Dec 7–Dec 13, 2026\" email sent 7:53 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/17, 7:52 AM CT) for Dec 7\u201313; \"Fuel Dashboard Updated \u2013 Week of Dec 7\u2013Dec 13, 2026\" email sent 7:53 AM CT, after the page push"
     },
     {
       "agentId": "mtd-fuel-trends",
       "at": 1797516100000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/17, 8:01 AM CT): December forecast revised per owner request; \"Fuel Dashboard Updated (Revised) – Week of Dec 7–Dec 13, 2026\" email sent 8:03 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/17, 8:01 AM CT): December forecast revised per owner request; \"Fuel Dashboard Updated (Revised) \u2013 Week of Dec 7\u2013Dec 13, 2026\" email sent 8:03 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
       "at": 1797519867000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/17, 9:04 AM CT) for Dec 16 alerts; \"EnTouch/BMS alerts updated - Wed Dec 16\" email sent 9:04 AM CT, after the page push"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1797525189000,
-      "status": "ok",
-      "summary": "Project Summary Report published on GitHub (push Thu 12/17, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -1414,7 +1318,7 @@
       "agentId": "registration-inspection-report",
       "at": 1798029394000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Wed 12/23, 6:36 AM CT) from the 12/23 Fexa report; \"Registration & Inspection Report — Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Wed 12/23, 6:36 AM CT) from the 12/23 Fexa report; \"Registration & Inspection Report \u2014 Updated and Ready for Review\" email sent 6:36 AM CT, after the page push"
     },
     {
       "agentId": "store-dev-fleet-update",
@@ -1459,12 +1363,6 @@
       "summary": "Page updated on GitHub (push Thu 12/24, 3:05 AM CT): Daily update 2026-12-24"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1798106593000,
-      "status": "ok",
-      "summary": "Module export staged on GitHub (push Thu 12/24, 4:03 AM CT): 1 closed, 1 flags; contingency email and final publish still to come"
-    },
-    {
       "agentId": "fleet-out-of-service",
       "at": 1798108056000,
       "status": "ok",
@@ -1480,19 +1378,13 @@
       "agentId": "mtd-fuel-trends",
       "at": 1798119209000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/24, 7:33 AM CT) for Dec 14–20; \"Fuel Dashboard Updated – Week of Dec 14–Dec 20, 2026\" email sent 7:34 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/24, 7:33 AM CT) for Dec 14\u201320; \"Fuel Dashboard Updated \u2013 Week of Dec 14\u2013Dec 20, 2026\" email sent 7:34 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
       "at": 1798124627000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/24, 9:03 AM CT) for Dec 24 alerts; \"EnTouch/BMS alerts updated - Thu Dec 24\" email sent 9:03 AM CT, after the page push"
-    },
-    {
-      "agentId": "project-summary-progress",
-      "at": 1798129993000,
-      "status": "ok",
-      "summary": "Project Summary Report published on GitHub (push Thu 12/24, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
     },
     {
       "agentId": "report-hub-date-updater",
@@ -1693,12 +1585,6 @@
       "summary": "Page updated on GitHub (push Thu 12/31, 3:05 AM CT): Daily update 2026-12-31; Fexa email received 2:00 AM CT"
     },
     {
-      "agentId": "project-summary-progress",
-      "at": 1798711401000,
-      "status": "ok",
-      "summary": "Module export staged on GitHub (push Thu 12/31, 4:03 AM CT): 1 closed, 1 flags; contingency email and final publish still to come"
-    },
-    {
       "agentId": "fleet-out-of-service",
       "at": 1798713238000,
       "status": "ok",
@@ -1708,7 +1594,7 @@
       "agentId": "mtd-fuel-trends",
       "at": 1798723995000,
       "status": "ok",
-      "summary": "Page updated on GitHub (push Thu 12/31, 7:33 AM CT) for Dec 21–27; \"Fuel Dashboard Updated – Week of Dec 21–Dec 27, 2026\" email sent 7:34 AM CT, after the page push"
+      "summary": "Page updated on GitHub (push Thu 12/31, 7:33 AM CT) for Dec 21\u201327; \"Fuel Dashboard Updated \u2013 Week of Dec 21\u2013Dec 27, 2026\" email sent 7:34 AM CT, after the page push"
     },
     {
       "agentId": "bms-alert-report",
@@ -1727,6 +1613,126 @@
       "at": 1798721483000,
       "status": "ok",
       "summary": "Page updated on GitHub (push Thu 12/31, 6:51 AM CT): Daily date sync: Project Summary & Progress"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1793641949000,
+      "status": "ok",
+      "summary": "Report published on GitHub (push Mon 11/2, 11:52 AM CT), first automated run"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1793872982000,
+      "status": "ok",
+      "summary": "Report staged on GitHub (push Thu 11/5, 4:03 AM CT), Module export loaded"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1793978197000,
+      "status": "ok",
+      "summary": "Report updated on GitHub (push Fri 11/6, 9:16 AM CT)"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1794238983000,
+      "status": "ok",
+      "summary": "Repo updated on GitHub (push Mon 11/9, 9:43 AM CT): 113 Montgomery photos added to the 11/9 meeting notes"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1794477790000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 11/12, 4:03 AM CT): 11 closed, 0 flags"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1794501191000,
+      "status": "ok",
+      "summary": "Project Summary Report 2026-11-12 published on GitHub (push Thu 11/12, 10:33 AM CT), after the 10:30 AM Contingency email"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1795082588000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 11/19, 4:03 AM CT)"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1795106005000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 11/19, 10:33 AM CT): rebuild after the 10:30 AM Contingency email"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1795687386000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 11/26, 4:03 AM CT); contingency email and final publish still to come"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1795710794000,
+      "status": "ok",
+      "summary": "Page updated on GitHub (push Thu 11/26, 10:33 AM CT): Project Summary Report 2026-11-26, published after the 10:30 AM Contingency email"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1796292192000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 12/3, 4:03 AM CT); contingency email and final publish still to come"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1796315594000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/3, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1796896991000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 12/10, 4:03 AM CT); contingency email and final publish still to come"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1796920391000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/10, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1797501790000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 12/17, 4:03 AM CT); contingency email and final publish still to come"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1797525189000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/17, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1798106593000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 12/24, 4:03 AM CT): 1 closed, 1 flags; contingency email and final publish still to come"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1798129993000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/24, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1798711401000,
+      "status": "ok",
+      "summary": "Module export staged on GitHub (push Thu 12/31, 4:03 AM CT): 1 closed, 1 flags; contingency email and final publish still to come"
+    },
+    {
+      "agentId": "project-summary-progress",
+      "at": 1798734813000,
+      "status": "ok",
+      "summary": "Project Summary Report published on GitHub (push Thu 12/31, 10:33 AM CT) after the contingency email arrived 10:30 AM CT"
     }
   ],
   "inputs": [
